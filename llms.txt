@@ -61,6 +61,10 @@ Für Handwerk, Hausmeisterdienste, Facility Management und Kommunen.
 - [Google Play](https://play.google.com/store/apps/details?id=com.feuerdex.app): Android-App
 - [Dexware](https://dexware.app/): alle Apps von Dexware
 
+## Gratis-Werkzeuge
+
+- [Feuerlöscherprüfung: Prüfprotokoll gratis online](https://feuerdex.dexware.app/feuerloescher-pruefprotokoll-online.html): Feuerlöscher überprüfen und das Prüfprotokoll gratis online ausfüllen: 12 Prüfpunkte, Ampel, nächste Prüfung, als PDF speichern. Ohne Konto.
+
 ## Ratgeber
 
 - [Feuerlöscher-Überprüfung Österreich: AStV-Fristen](https://feuerdex.dexware.app/ratgeber-feuerloescher-oesterreich.html): Wie oft müssen Feuerlöscher in Österreich überprüft werden? Jedes 2. Kalenderjahr, längstens 27 Monate (§ 13 AStV): wer prüft, was der Aufkleber ersetzt.
