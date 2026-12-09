@@ -37,6 +37,7 @@ Für Handwerk, Hausmeisterdienste, Facility Management und Kommunen.
 
 ## Was FeuerDex nicht ist
 
+- Keine Behörden-App: FeuerDex ist ein privates Produkt von Dexware und steht in keiner Verbindung zu DGUV, Berufsgenossenschaften, AUVA, Arbeitsinspektion, SUVA oder Behörden.
 - Kein Ersatz für die sachkundige Person: FeuerDex unterstützt ausschließlich bei der Dokumentation und ersetzt keine fachliche Beurteilung. Die Prüfung führt eine sachkundige Person durch.
 - Keine Rechtsberatung: Die Ratgeber von FeuerDex geben die Vorschriften allgemein verständlich wieder und ersetzen keine Rechtsberatung.
 - Eine iPhone-App im App Store gibt es noch nicht; am iPhone und iPad läuft FeuerDex im Browser (Feuerlöscher prüfen — mit Checkliste, Fotos und Unterschrift). QR-Scan, Erinnerungen und einige Extras gibt es vorerst nur in der Android-App.
