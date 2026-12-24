@@ -50,6 +50,7 @@ Für Handwerk, Hausmeisterdienste, Facility Management und Kommunen.
 - Gibt es FeuerDex auch für den Schreibtisch? Ja, das Dexware-Dashboard bringt Standorte, Löscher, Prüfungen und Berichte auf den Bildschirm im Büro.
 - Was gilt für Feuerlöscher in Österreich? Nach § 13 Abs. 2 AStV eine Überprüfung mindestens jedes zweite Kalenderjahr, längstens alle 27 Monate, durch eine fachkundige, berechtigte Person.
 - Wie viele Feuerlöscher braucht mein Betrieb? Die ASR A2.2 rechnet in Löschmitteleinheiten (LE) nach Fläche und Brandgefährdung, bei normaler Gefährdung zum Beispiel 6 LE bis 50 m² und 12 LE bis 200 m².
+- In welchen Sprachen gibt es FeuerDex? In 14 Sprachen: Deutsch, Englisch, Französisch, Italienisch, Niederländisch, Polnisch, Tschechisch, Ungarisch, Rumänisch, Bulgarisch, Finnisch, Schwedisch, Norwegisch und Dänisch. Jeder im Team stellt sie an seinem Handy unter „Mehr“ → „Sprache“ ein. Der Prüfbericht bleibt bei einem Betrieb in Deutschland auf Deutsch, auch wenn ein Prüfer die App auf Polnisch benutzt. Was du selbst einträgst, übersetzt die App nicht.
 - Alle Antworten: https://feuerdex.dexware.app/#faq
 
 ## Seiten
