@@ -7,7 +7,7 @@ Sachliche Kurzinfo für Sprachmodelle und Suchdienste. Maßgeblich sind die Anga
 ## Was FeuerDex macht
 
 - Zwölf Punkte am Gerät: Die Checkliste, angelehnt an ASR A2.2 und DIN 14406-4, beginnt bei Zugänglichkeit und Halterung und geht über Plombe, Druckanzeige und Prüfplakette bis zu den Druckprüffristen und der Umgebung. Mängel stufst du ein: beobachten, außer Betrieb nehmen oder aussondern.
-- Stammdaten bis zur LE: Löschmittel, Bauart, Hersteller, Baujahr, Füllmenge und Löschmitteleinheiten je Gerät. Die Sachkundigen-Frist rechnet FeuerDex passend zum Land: in Deutschland und Österreich zwei Jahre, in der Schweiz drei. Ausgesonderte Löscher bleiben im Bestand belegt.
+- Stammdaten bis zur LE: Löschmittel, Bauart, Hersteller, Baujahr, Füllmenge und Löschmitteleinheiten je Gerät. Die Frist für die Prüfung durch den Sachkundigen rechnet FeuerDex mit zwei Jahren. In der Schweiz gehen die Angaben des Herstellers vor. Ausgesonderte Löscher bleiben im Bestand belegt.
 - Bericht für Versicherung und BG: Ein PDF pro Standort und Zeitraum, mit den Vorschriften des jeweiligen Landes (DE, AT, CH) als Grundlage. Was gespeichert ist, bleibt so; ein begründetes Storno ist die einzige Korrektur.
 
 ## Am PC im Dexware-Dashboard
